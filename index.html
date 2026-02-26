@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="SneakersStore — Las zapatillas que definen tu estilo. Tienda online de sneakers exclusivos con envío rápido. Compra fácil por WhatsApp." />
+  <title>SneakersStore | Zapatillas Exclusivas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__container">
+
+      <!-- SVG LOGO -->
+      <a href="#inicio" class="navbar__logo" aria-label="SneakersStore inicio">
+        <svg class="logo-svg" width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true">
+          <!-- Shoe sole -->
+          <rect x="3" y="28" width="36" height="7" rx="3.5" class="logo-sole" />
+          <!-- Shoe upper body -->
+          <path d="M6 28 C6 18 10 12 18 11 L30 11 C35 11 39 15 39 20 L39 28 Z" class="logo-upper" />
+          <!-- Lace line 1 -->
+          <line x1="14" y1="17" x2="24" y2="15" stroke-width="1.5" stroke-linecap="round" class="logo-lace" />
+          <!-- Lace line 2 -->
+          <line x1="14" y1="20" x2="25" y2="18" stroke-width="1.5" stroke-linecap="round" class="logo-lace" />
+          <!-- Toe cap highlight -->
+          <ellipse cx="10" cy="24" rx="4" ry="3" class="logo-cap" />
+          <!-- Brand stripe -->
+          <path d="M22 13 L36 18" stroke-width="2.5" stroke-linecap="round" class="logo-stripe" />
+        </svg>
+        <span class="logo-text">SNEAKERS<span class="accent">STORE</span></span>
+      </a>
+
+      <ul class="navbar__menu" id="navMenu">
+        <li><a href="#inicio" class="nav-link">Inicio</a></li>
+        <li><a href="#productos" class="nav-link">Productos</a></li>
+        <li><a href="#ofertas" class="nav-link">Ofertas</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+      </ul>
+
+      <div class="navbar__actions">
+        <!-- THEME TOGGLE -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+          <svg class="theme-icon" id="themeIcon" viewBox="0 0 40 40" width="22" height="22" fill="none"
+            xmlns="http://www.w3.org/2000/svg">
+            <!-- Sun rays (visible in light mode) -->
+            <g class="sun-group">
+              <circle cx="20" cy="20" r="7" class="sun-core" />
+              <line x1="20" y1="4" x2="20" y2="8" stroke-width="2.5" stroke-linecap="round" class="sun-ray" />
+              <line x1="20" y1="32" x2="20" y2="36" stroke-width="2.5" stroke-linecap="round" class="sun-ray" />
+              <line x1="4" y1="20" x2="8" y2="20" stroke-width="2.5" stroke-linecap="round" class="sun-ray" />
+              <line x1="32" y1="20" x2="36" y2="20" stroke-width="2.5" stroke-linecap="round" class="sun-ray" />
+              <line x1="8.69" y1="8.69" x2="11.51" y2="11.51" stroke-width="2.5" stroke-linecap="round"
+                class="sun-ray" />
+              <line x1="28.49" y1="28.49" x2="31.31" y2="31.31" stroke-width="2.5" stroke-linecap="round"
+                class="sun-ray" />
+              <line x1="8.69" y1="31.31" x2="11.51" y2="28.49" stroke-width="2.5" stroke-linecap="round"
+                class="sun-ray" />
+              <line x1="28.49" y1="11.51" x2="31.31" y2="8.69" stroke-width="2.5" stroke-linecap="round"
+                class="sun-ray" />
+            </g>
+            <!-- Moon (visible in dark mode) -->
+            <g class="moon-group">
+              <path
+                d="M28 20.5 C28 25.75 23.75 30 18.5 30 C14.47 30 11.02 27.56 9.5 24.04 C11.03 24.67 12.72 25 14.5 25 C21.4 25 27 19.4 27 12.5 C27 10.72 26.67 9.03 26.04 7.5 C27.56 9.02 28.5 11.15 28 20.5 Z"
+                class="moon-path" />
+            </g>
+          </svg>
+        </button>
+
+        <a href="https://wa.me/5491100000000" class="btn btn--primary navbar__cta" target="_blank" rel="noopener">
+          Comprar ahora
+        </a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════ HERO ═══════════════════════ -->
+  <section class="hero" id="inicio">
+    <div class="hero__overlay"></div>
+    <!-- Hero: free-to-use image from Unsplash (sneakers, B&W aesthetic) -->
+    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1400&q=85&auto=format&fit=crop"
+      alt="Zapatilla premium SneakersStore" class="hero__bg" loading="eager" />
+    <div class="hero__content">
+      <p class="hero__label">Nueva Colección 2025</p>
+      <h1 class="hero__title">Las zapatillas<br /><span class="accent">que definen</span><br />tu estilo</h1>
+      <p class="hero__subtitle">Streetwear premium. Stock limitado. Envío inmediato.</p>
+      <div class="hero__actions">
+        <a href="#productos" class="btn btn--primary btn--lg">Ver colección</a>
+        <a href="https://wa.me/5491100000000" class="btn btn--outline btn--lg" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+            <path
+              d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.122 1.532 5.854L.057 23.428a.5.5 0 0 0 .515.572l5.701-1.495A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.806 9.806 0 0 1-5.034-1.384l-.36-.214-3.733.979.996-3.648-.235-.374A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z" />
+          </svg>
+          Escribinos
+        </a>
+      </div>
+      <div class="hero__stats">
+        <div class="stat"><span class="stat__num">500+</span><span class="stat__label">Modelos</span></div>
+        <div class="stat__divider"></div>
+        <div class="stat"><span class="stat__num">98%</span><span class="stat__label">Satisfacción</span></div>
+        <div class="stat__divider"></div>
+        <div class="stat"><span class="stat__num">24h</span><span class="stat__label">Envío</span></div>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 5v14M5 12l7 7 7-7" />
+      </svg>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ BADGE STRIP ═══════════════════════ -->
+  <div class="badge-strip">
+    <div class="badge-strip__track">
+      <span>🔥 ENVÍO GRATIS DESDE $50.000</span>
+      <span>✅ STOCK REAL EN TODO MOMENTO</span>
+      <span>💳 6 CUOTAS SIN INTERÉS</span>
+      <span>📦 DEVOLUCIÓN GRATIS</span>
+      <span>⚡ DESPACHO EN 24HS</span>
+      <span>🔥 ENVÍO GRATIS DESDE $50.000</span>
+      <span>✅ STOCK REAL EN TODO MOMENTO</span>
+      <span>💳 6 CUOTAS SIN INTERÉS</span>
+      <span>📦 DEVOLUCIÓN GRATIS</span>
+      <span>⚡ DESPACHO EN 24HS</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════ PRODUCTOS ═══════════════════════ -->
+  <section class="products" id="productos">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Colección 2025</p>
+        <h2 class="section-title">Nuestros <span class="accent">Modelos</span></h2>
+        <p class="section-desc">Streetwear auténtico. Cada par, una declaración.</p>
+      </div>
+      <div class="filter-tabs" id="filterTabs">
+        <button class="filter-tab active" data-filter="all">Todos</button>
+        <button class="filter-tab" data-filter="running">Running</button>
+        <button class="filter-tab" data-filter="basketball">Basketball</button>
+        <button class="filter-tab" data-filter="lifestyle">Lifestyle</button>
+      </div>
+      <div class="products__grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ OFERTAS ═══════════════════════ -->
+  <section class="offers" id="ofertas">
+    <div class="container">
+      <div class="offers__inner">
+        <div class="offers__text">
+          <p class="section-label">🎯 Oferta limitada</p>
+          <h2 class="section-title">Hasta <span class="accent">40% OFF</span><br />en modelos seleccionados</h2>
+          <p class="offers__desc">Aprovechá los descuentos de temporada antes de que se agote el stock. Escribinos por
+            WhatsApp y consultá tu modelo favorito.</p>
+          <a href="https://wa.me/5491100000000?text=Hola%2C%20quiero%20consultar%20por%20las%20ofertas%20disponibles"
+            class="btn btn--primary btn--lg" target="_blank" rel="noopener">
+            Ver ofertas por WhatsApp
+          </a>
+        </div>
+        <div class="offers__badge">
+          <div class="offers__circle">
+            <span class="offers__pct">40%</span>
+            <span class="offers__off">OFF</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CONTACTO ═══════════════════════ -->
+  <section class="contact" id="contacto">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Estamos para ayudarte</p>
+        <h2 class="section-title">¿Tenés <span class="accent">dudas</span>?</h2>
+        <p class="section-desc">Chateá con nosotros directo por WhatsApp</p>
+      </div>
+      <div class="contact__cards">
+        <div class="contact__card">
+          <div class="contact__icon">📱</div>
+          <h3>WhatsApp</h3>
+          <p>Respondemos en menos de 1 hora</p>
+          <a href="https://wa.me/5491100000000" class="btn btn--primary" target="_blank" rel="noopener">Chatear
+            ahora</a>
+        </div>
+        <div class="contact__card">
+          <div class="contact__icon">📸</div>
+          <h3>Instagram</h3>
+          <p>Seguinos para ver los últimos lanzamientos</p>
+          <a href="https://instagram.com/sneakersstore" class="btn btn--outline" target="_blank"
+            rel="noopener">@SneakersStore</a>
+        </div>
+        <div class="contact__card">
+          <div class="contact__icon">⏰</div>
+          <h3>Horario</h3>
+          <p>Lunes a Viernes: 9hs - 20hs<br />Sábados: 10hs - 15hs</p>
+          <a href="https://wa.me/5491100000000" class="btn btn--ghost" target="_blank" rel="noopener">Consultar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <!-- Inline SVG logo (footer version) -->
+          <svg class="footer__logo-svg" width="48" height="48" viewBox="0 0 42 42" fill="none"
+            xmlns="http://www.w3.org/2000/svg">
+            <rect x="3" y="28" width="36" height="7" rx="3.5" class="logo-sole" />
+            <path d="M6 28 C6 18 10 12 18 11 L30 11 C35 11 39 15 39 20 L39 28 Z" class="logo-upper" />
+            <line x1="14" y1="17" x2="24" y2="15" stroke-width="1.5" stroke-linecap="round" class="logo-lace" />
+            <line x1="14" y1="20" x2="25" y2="18" stroke-width="1.5" stroke-linecap="round" class="logo-lace" />
+            <ellipse cx="10" cy="24" rx="4" ry="3" class="logo-cap" />
+            <path d="M22 13 L36 18" stroke-width="2.5" stroke-linecap="round" class="logo-stripe" />
+          </svg>
+          <p class="footer__tagline">El estilo que pisa fuerte.</p>
+          <p class="footer__desc">Tienda especializada en sneakers auténticos y ediciones limitadas. Calidad
+            garantizada.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Tienda</h4>
+          <ul>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#ofertas">Ofertas</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Información</h4>
+          <ul>
+            <li><a href="#">Envíos y devoluciones</a></li>
+            <li><a href="#">Autenticidad garantizada</a></li>
+            <li><a href="#">Guía de tallas</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="https://wa.me/5491100000000" target="_blank">WhatsApp</a></li>
+            <li><a href="https://instagram.com/sneakersstore" target="_blank">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2025 SneakersStore. Todos los derechos reservados.</p>
+        <p>Hecho con ❤️ para los verdaderos fanáticos del sneaker</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════ WHATSAPP FLOAT ═══════════════════════ -->
+  <a href="https://wa.me/5491100000000" class="whatsapp-float" id="waFloat" target="_blank" rel="noopener"
+    aria-label="Contactar por WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+      <path
+        d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.122 1.532 5.854L.057 23.428a.5.5 0 0 0 .515.572l5.701-1.495A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.806 9.806 0 0 1-5.034-1.384l-.36-.214-3.733.979.996-3.648-.235-.374A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z" />
+    </svg>
+    <span class="whatsapp-float__tooltip">¡Comprar por WhatsApp!</span>
+  </a>
+
+  <!-- ═══════════════════════ PRODUCT MODAL ═══════════════════════ -->
+  <div class="modal" id="productModal">
+    <div class="modal__overlay" id="modalOverlay"></div>
+    <div class="modal__content">
+      <button class="modal__close" id="modalClose">✕</button>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
