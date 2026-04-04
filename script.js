@@ -8,7 +8,7 @@
 // ══════════════════════════════════════════════
 // 📞 CONFIGURACIÓN GLOBAL
 // ══════════════════════════════════════════════
-const WA_NUMBER = "5491100000000"; // ← Cambiá este número por el tuyo (sin + ni espacios)
+const WA_NUMBER = "5491135140787"; // ← Cambiá este número por el tuyo (sin + ni espacios)
 
 // ══════════════════════════════════════════════
 // 🛒 BASE DE DATOS DE PRODUCTOS
